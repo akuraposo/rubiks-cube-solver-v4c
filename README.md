@@ -73,7 +73,7 @@ the 60-second wall budget; two runs write byte-identical solutions
 
 - `main.ts` — the whole solver (entrypoint, run as `node /bot/main.ts`).
 - `bench/` — local benchmark harness (kit scorer + set generator; not part
-  of the graded entry's runtime, kept here for transparency).
-- `sets/` — extra practice sets drawn with the kit's generator.
+  of the graded entry's runtime, kept here for transparency). Extra practice
+  sets are drawn with it from the kit's own generator; they are not shipped.
 - `LICENSE` — MIT.
 - `.makefun/owner.json` — claim file naming the payout wallet.
